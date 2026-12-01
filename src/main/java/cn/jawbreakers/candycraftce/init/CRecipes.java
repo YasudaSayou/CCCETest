@@ -15,6 +15,8 @@ public class CRecipes {
 	public static final DeferredRegister<RecipeType<?>> RECIPE_TYPES = DeferredRegister.create(Registries.RECIPE_TYPE, CandyCraftCE.MOD_ID);
 
 	public static final DeferredHolder<RecipeSerializer<?>, RecipeSerializer<SugarSmeltingRecipe>> SUGAR_SMELTING_SERIALIZER = RECIPE_SERIALIZERS.register("sugar_smelting", () -> new SimpleCookingSerializer<>(SugarSmeltingRecipe::new, 200));
+	public static final DeferredHolder<RecipeSerializer<?>, RecipeSerializer<SugarFactoryRecipe>> SUGAR_FACTORY_SERIALIZER = RECIPE_SERIALIZERS.register("sugar_factory", SugarFactoryRecipe.Serializer::new);
 
 	public static final DeferredHolder<RecipeType<?>, RecipeType<SugarSmeltingRecipe>> SUGAR_SMELTING_RECIPE = RECIPE_TYPES.register("sugar_smelting", () -> RecipeType.simple(CandyCraftCE.prefix("sugar_smelting")));
+	public static final DeferredHolder<RecipeType<?>, RecipeType<SugarFactoryRecipe>> SUGAR_FACTORY_RECIPE = RECIPE_TYPES.register("sugar_factory", () -> RecipeType.simple(CandyCraftCE.prefix("sugar_factory")));
 }

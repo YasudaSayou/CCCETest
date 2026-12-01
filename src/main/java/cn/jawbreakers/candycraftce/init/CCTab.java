@@ -176,6 +176,8 @@ public class CCTab {
 			output.accept(CBlocks.LICORICE_FURNACE);
 			output.accept(CBlocks.CHOCOLATE_FURNACE);
 			output.accept(CBlocks.WHITE_CHOCOLATE_FURNACE);
+			output.accept(CBlocks.SUGAR_FACTORY);
+			output.accept(CBlocks.ADVANCED_SUGAR_FACTORY);
 			output.accept(CBlocks.MARSHMALLOW_FENCE);
 			output.accept(CBlocks.DARK_MARSHMALLOW_FENCE);
 			output.accept(CBlocks.LIGHT_MARSHMALLOW_FENCE);

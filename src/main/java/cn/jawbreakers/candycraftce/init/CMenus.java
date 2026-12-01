@@ -14,4 +14,5 @@ public class CMenus {
 
 	public static final DeferredHolder<MenuType<?>, MenuType<LicoriceFurnaceMenu>> LICORICE_FURNACE = MENUS.register("licorice_furnace", () -> new MenuType<>(LicoriceFurnaceMenu::new, FeatureFlags.DEFAULT_FLAGS));
 	public static final DeferredHolder<MenuType<?>, MenuType<ChocolateFurnaceMenu>> CHOCOLATE_FURNACE = MENUS.register("chocolate_furnace", () -> new MenuType<>(ChocolateFurnaceMenu::new, FeatureFlags.DEFAULT_FLAGS));
+	public static final DeferredHolder<MenuType<?>, MenuType<SugarFactoryMenu>> SUGAR_FACTORY = MENUS.register("sugar_factory", () -> new MenuType<>(SugarFactoryMenu::new, FeatureFlags.DEFAULT_FLAGS));
 }

@@ -100,6 +100,8 @@ public class CBlocks {
 	public static final DeferredBlock<Block> LICORICE_FURNACE = register("licorice_furnace", () -> new LicoriceFurnaceBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.FURNACE).mapColor(MapColor.COLOR_BLACK)));
 	public static final DeferredBlock<Block> CHOCOLATE_FURNACE = register("chocolate_furnace", () -> new ChocolateFurnaceBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.FURNACE).mapColor(MapColor.TERRACOTTA_BROWN)));
 	public static final DeferredBlock<Block> WHITE_CHOCOLATE_FURNACE = register("white_chocolate_furnace", () -> new ChocolateFurnaceBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.FURNACE).mapColor(MapColor.TERRACOTTA_WHITE)));
+	public static final DeferredBlock<Block> SUGAR_FACTORY = register("sugar_factory", () -> new SugarFactoryBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.STONE).mapColor(MapColor.METAL)));
+	public static final DeferredBlock<Block> ADVANCED_SUGAR_FACTORY = register("advanced_sugar_factory", () -> new SugarFactoryBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.STONE).mapColor(MapColor.METAL)));
 	public static final DeferredBlock<Block> MARSHMALLOW_FENCE = register("marshmallow_fence", () -> new FenceBlock(BlockBehaviour.Properties.ofFullCopy(MARSHMALLOW_PLANKS.get())));
 	public static final DeferredBlock<Block> DARK_MARSHMALLOW_FENCE = register("dark_marshmallow_fence", () -> new FenceBlock(BlockBehaviour.Properties.ofFullCopy(DARK_MARSHMALLOW_PLANKS.get())));
 	public static final DeferredBlock<Block> LIGHT_MARSHMALLOW_FENCE = register("light_marshmallow_fence", () -> new FenceBlock(BlockBehaviour.Properties.ofFullCopy(LIGHT_MARSHMALLOW_PLANKS.get())));

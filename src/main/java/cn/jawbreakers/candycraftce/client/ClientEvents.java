@@ -26,6 +26,7 @@ public class ClientEvents {
 	public static void registerScreens(RegisterMenuScreensEvent event) {
 		event.register(CMenus.LICORICE_FURNACE.get(), LicoriceFurnaceScreen::new);
 		event.register(CMenus.CHOCOLATE_FURNACE.get(), ChocolateFurnaceScreen::new);
+		event.register(CMenus.SUGAR_FACTORY.get(), SugarFactoryScreen::new);
 	}
 
 	@SubscribeEvent

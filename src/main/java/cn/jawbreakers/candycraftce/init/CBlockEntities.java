@@ -13,4 +13,5 @@ public class CBlockEntities {
 
 	public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<LicoriceFurnaceBlockEntity>> LICORICE_FURNACE = BLOCK_ENTITIES.register("licorice_furnace", () -> BlockEntityType.Builder.of(LicoriceFurnaceBlockEntity::new, CBlocks.LICORICE_FURNACE.get()).build(null));
 	public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<ChocolateFurnaceBlockEntity>> CHOCOLATE_FURNACE = BLOCK_ENTITIES.register("chocolate_furnace", () -> BlockEntityType.Builder.of(ChocolateFurnaceBlockEntity::new, CBlocks.CHOCOLATE_FURNACE.get(), CBlocks.WHITE_CHOCOLATE_FURNACE.get()).build(null));
+	public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<SugarFactoryBlockEntity>> SUGAR_FACTORY = BLOCK_ENTITIES.register("sugar_factory", () -> BlockEntityType.Builder.of(SugarFactoryBlockEntity::new, CBlocks.SUGAR_FACTORY.get(), CBlocks.ADVANCED_SUGAR_FACTORY.get()).build(null));
 }
